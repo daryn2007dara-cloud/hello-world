@@ -1,0 +1,12 @@
+body {
+  background: #53a6ff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 80px;
+}
+
+h1 {
+  color: #2563eb;
+  transform-style: flat;
+  transition: ease-in 3s;
+}
